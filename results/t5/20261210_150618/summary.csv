@@ -1,0 +1,2 @@
+run_id,scenario,safe_margin,success,mission_time_s,actual_distance_m,planned_length_m,plan_count,plan_time_ms_total,expanded_total,hv_steps,diag_steps,turns,initial_planned_length_m,initial_plan_time_ms,initial_expanded,initial_hv_steps,initial_diag_steps,initial_turns,replan_count,min_obstacle_dist_m,wp1_err_m,wp2_err_m,wp3_err_m,wp4_err_m,wp5_err_m,mean_err_m,max_err_m,min_map_clearance_m
+20261210_150618,t5,0.700,1,161.200,57.083,105.632,9,889.880,150101,2484,0,52,54.538,564.984,55650,1180,0,28,4,0.753,0.171,0.168,0.177,0.163,0.176,0.171,0.177,0.741

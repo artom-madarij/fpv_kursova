@@ -1,0 +1,25 @@
+t_s,event,detail
+10.272,mission_start,
+15.584,plan,wp=1 length=17.05
+16.766,obstacle_on_path,"pos=(0.28, 0.02)"
+16.934,wait_obstacle,holding position
+18.538,replan,after obstacle wait
+18.811,plan,wp=1 length=14.72
+27.267,obstacle_on_path,"pos=(2.00, 3.61)"
+27.39,wait_obstacle,holding position
+28.993,replan,after obstacle wait
+29.28,plan,wp=1 length=15.29
+43.776,obstacle_on_path,"pos=(-0.57, 8.00)"
+43.902,wait_obstacle,holding position
+45.523,replan,after obstacle wait
+45.823,plan,wp=1 length=10.80
+72.826,waypoint_reached,"wp=1 error=0.189 pos=(-5.19, -0.31)"
+73.139,plan,wp=2 length=1.84
+77.875,waypoint_reached,"wp=2 error=0.176 pos=(-5.75, 1.23)"
+78.208,plan,wp=3 length=15.70
+118.737,waypoint_reached,"wp=3 error=0.200 pos=(-8.21, 0.60)"
+119.082,plan,wp=4 length=1.38
+122.569,waypoint_reached,"wp=4 error=0.199 pos=(-8.20, -0.60)"
+122.932,plan,wp=5 length=19.45
+172.64,waypoint_reached,"wp=5 error=0.196 pos=(-5.21, -1.20)"
+177.875,finished,"success=True pos=(-5.22, -1.32)"

@@ -1,0 +1,41 @@
+planner_node:
+  ros__parameters:
+    safe_margin: 0.7
+    margin_buffer: 0.15
+    occupied_threshold: 50
+    allow_unknown: true
+    unknown_penalty: 1.5
+    astar_weight: 1.0
+    map_padding: 2.0
+    scan_obstacle_range: 4.0
+
+flight_test:
+  ros__parameters:
+    waypoints: [5.2, 0.5, 5.8, -1.4, 8.2, -0.4, 8.2, 0.8, 5.2, 1.4]
+    max_speed: 0.6
+    target_tolerance: 0.20
+    safe_margin: 0.7
+    kp: 0.5
+    takeoff_altitude: 1.5
+    hover_duration: 5.0
+    altitude_tolerance: 0.25
+
+    obstacle_stop_distance: 0.7
+    lidar_check_distance: 3.0
+    scan_sector_deg: 30.0
+    critical_obstacle_distance: 0.35
+    map_clearance_min_cells: 2
+    replan_cooldown: 1.5
+
+    replan_timeout: 10.0
+    replan_retry_interval: 1.0
+    telemetry_timeout: 3.0
+    scan_timeout: 2.0
+    map_timeout: 10.0
+    segment_timeout: 240.0
+    mission_timeout: 600.0
+    startup_check_timeout: 30.0
+    prearm_timeout: 90.0
+
+    base_frame: "base_link"
+    map_topic: "/map"
